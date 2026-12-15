@@ -1,7 +1,5 @@
-# Hi, I'm Leo 👋
+# 你好，我是 Leo 👋
 
-I'm a master's student building AI agents. Lately I've been thinking about what an agent should remember when a task spans several conversations, especially when someone changes their mind halfway through.
+我是一名在读硕士，主要关注 AI Agent、AI Infra 和端侧 AI。我对智能体如何在长任务中保留有用的记忆、根据反馈调整计划很感兴趣，也喜欢琢磨模型推理时的性能瓶颈，尤其是在手机这类内存和功耗都有限的设备上，怎样让模型跑得更快、更省资源。
 
-I love reading engineering blogs about AI infrastructure and on-device AI. My favorite posts walk through a specific problem, like how a team got a model to run on a phone, and show where the time and memory went.
-
-I also like building small tools for people I know. One of them is an Android app I made for my mom so she can photograph products at work and see which ones are about to expire, even when she's offline.
+平时喜欢逛技术博客，尤其爱看工程师分享他们怎么排查问题、做实验，以及最后为什么选了某个方案。读到有意思的想法，我也喜欢借助 AI 动手试一试，有时是写个脚本省掉几步重复操作，有时是给自己做个顺手的小工具。
