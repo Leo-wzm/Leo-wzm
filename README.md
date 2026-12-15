@@ -20,6 +20,10 @@ A personal reflection app where people can tell the assistant when a suggestion 
 
 *Both projects are private.*
 
+### [商品日期本 · Product Datebook](https://github.com/Leo-wzm/product-datebook)
+
+I built this offline Android app for my mom. She can take a photo, enter an expiry date, and see which products need attention first.
+
 ## Notes
 
-[Algorithm Notes](https://github.com/Leo-wzm/algorithm-notes) · Six short notes in Chinese on binary search, sliding windows, and interval boundaries, with runnable Python tests.
+[Algorithm Notes](https://github.com/Leo-wzm/algorithm-notes) · My data structures and algorithms notebook, with C++ examples and diagrams.
