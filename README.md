@@ -20,6 +20,10 @@ A personal reflection app where people can tell the assistant when a suggestion 
 
 *Both projects are private.*
 
+### [SERA · Sequential Edge Ranking](https://github.com/Leo-wzm/SERA-EdgeRank)
+
+If a network can afford only a few new connections, which one should come first? I use graph neural networks to rank candidate edges and revisit that decision after each change to the graph.
+
 ### [商品日期本 · Product Datebook](https://github.com/Leo-wzm/product-datebook)
 
 I built this offline Android app for my mom. She can take a photo, enter an expiry date, and see which products need attention first.
